@@ -114,3 +114,4 @@ If you like this project, please consider giving it a ⭐️ on [GitHub](https:/
 
 - [LinkedIn](https://www.linkedin.com/in/tejashri-taral-5006a82a0/)
 - [GitHub](https://github.com/Tejashri-Taral)
+- **all dependencies** installed
